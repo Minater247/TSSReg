@@ -180,7 +180,7 @@ check(
 );
 check(
   "text too wide for a split column is ellipsized",
-  record.texts.filter((t) => /^LE \/ CENTR 1\u2026$/.test(t.text)).length,
+  record.texts.filter((t) => t.text === "LE / CENTR...").length,
   1
 );
 check(
